@@ -1,0 +1,9 @@
+{
+  "client_id": "https://raw.githubusercontent.com/sunlightdiver/holvi-yhteys/main/holvi-yhteys-suora.json",
+  "client_name": "Työhuoneen infonäyttö",
+  "redirect_uris": ["http://localhost:8766/callback"],
+  "grant_types": ["authorization_code", "refresh_token"],
+  "response_types": ["code"],
+  "token_endpoint_auth_method": "none",
+  "scope": "user:openfinance_profile:read banking:read"
+}
